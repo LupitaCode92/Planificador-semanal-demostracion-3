@@ -46,3 +46,7 @@ Planificador-semanal/
 ## Historial de actualizaciones
 
 El proyecto recibió actualizaciones mediante Git y GitHub como parte de una práctica de control de versiones.
+
+### Prueba en rama secundaria
+
+Se realizó una modificación de prueba en la rama pruebas para demostrar el trabajo con ramas en Git.
